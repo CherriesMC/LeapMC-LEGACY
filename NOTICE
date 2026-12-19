@@ -1,0 +1,18 @@
+LeapMC-LEGACY / CherriesMC Fork Notice
+======================================
+
+This repository is a maintained fork of LeavesMC/Leaves (1.21.8 line),
+which is itself a fork of PaperMC/Paper.
+
+Upstream licensing, copyright notices, and the MIT author list remain intact.
+See LICENSE.md, licenses/GPL.md, and licenses/MIT.md.
+
+Modifications made by OutHimic / CherriesMC since 2026-09-30 include:
+- Bump leavesclip to 3.0.10
+- Avoid double creating stacktrace
+- Fix sign editing broken when container-passthrough is enabled
+- Fix Fakeplayer useon action
+
+See the repository git history for the full list and dates of changes. All
+modified files remain available under the GNU General Public License v3.0,
+except where an upstream author has chosen the MIT license.

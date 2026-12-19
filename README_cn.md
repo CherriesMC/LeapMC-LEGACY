@@ -10,6 +10,8 @@ Leaves
 
 > 一个致力于修复原版服务端被破坏特性的 [Paper](https://github.com/PaperMC/Paper) 分支
 
+> **LeapMC / CherriesMC Fork 说明：** 本仓库是 [LeavesMC/Leaves](https://github.com/LeavesMC/Leaves) 1.21.8 分支的维护分支，由 CherriesMC / EndlessMC 以 LeapMC-LEGACY 名义维护。上游 GPLv3 许可证与全部版权声明均完整保留，详见 [LICENSE.md](LICENSE.md) 与 [NOTICE](NOTICE)。自 2026-09-30 起的本地修改包括：将 leavesclip 更新至 3.0.10；避免重复创建堆栈跟踪；修复启用 container-passthrough 时的告示牌编辑问题；修复 Fakeplayer 使用交互问题。完整修改记录与日期请查看 git 历史。
+
 > 你可以在 [这里](https://docs.leavesmc.org/zh_Hans/leaves/reference/configuration) 查看所有的修改和修复内容
 
 ## 对于服务器管理员

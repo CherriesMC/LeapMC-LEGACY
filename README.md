@@ -10,6 +10,8 @@ Leaves
 
 > Fork of [Paper](https://github.com/PaperMC/Paper) aims at repairing broken vanilla properties.
 
+> **LeapMC / CherriesMC fork notice:** This repository is a maintained fork of [LeavesMC/Leaves](https://github.com/LeavesMC/Leaves) (1.21.8 line), hosted by CherriesMC / EndlessMC as LeapMC-LEGACY. Upstream GPLv3 licensing and all copyright notices are retained; see [LICENSE.md](LICENSE.md) and [NOTICE](NOTICE). Local modifications since 2026-09-30 include: updating leavesclip to 3.0.10; avoiding double stacktrace creation; fixing sign editing when container-passthrough is enabled; and fixing Fakeplayer useon actions. Refer to the git history for the complete list and dates of changes.
+
 > You can see what we modify and fix at [here](https://docs.leavesmc.org/en/leaves/reference/configuration)
 
 ## How To (Server Admins)
